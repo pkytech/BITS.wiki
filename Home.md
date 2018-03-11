@@ -13,9 +13,9 @@ This wiki holds the code for Proof Of Concept related to BITS MTech dissertation
 3. After successful build of common component, go to `BITS/dissertation/microservices` folder and build all microservices using command `mvn clean compile package`. After successful build starts servers
 4. Start servers in following order using command (in sequence)
 * eureka-server - Goto `BITS/dissertation/eureka-server` and start using command `java -jar target/eureka-server-1.0.0-SNAPSHOT.jar`
-* acquirer - Goto `BITS/dissertation/acquirer` and start using command `java -jar target/acquirer-service-1.0.0-SNAPSHOT.jar`
-* Payment - Goto `BITS/dissertation/payment` and start using command `java -jar target/payment-service-1.0.0-SNAPSHOT.jar`
-* Order - Goto `BITS/dissertation/order` and start using command `java -jar target/order-service-1.0.0-SNAPSHOT.jar`
-* Billing - Goto `BITS/dissertation/payment` and start using command `java -jar target/billing-service-1.0.0-SNAPSHOT.jar`
+* acquirer - Goto `BITS/dissertation/microservices/acquirer` and start using command `java -jar target/acquirer-service-1.0.0-SNAPSHOT.jar`
+* Payment - Goto `BITS/dissertation/microservices/payment` and start using command `java -jar target/payment-service-1.0.0-SNAPSHOT.jar`
+* Order - Goto `BITS/dissertation/microservices/order` and start using command `java -jar target/order-service-1.0.0-SNAPSHOT.jar`
+* Billing - Goto `BITS/dissertation/microservices/billing` and start using command `java -jar target/billing-service-1.0.0-SNAPSHOT.jar`
 5. Then open http://localhost:8999/ in browser and verify that all serves are registered in Eureka=server
-6. Open command prompt and run tests
+6. Open command prompt `BITS/dissertation/FlowTest` and run tests using command `mvn clean compile test`. The test result will be created in target folder `BITS/dissertation/FlowTest/target/surefire-reports/emailable-report.html`
