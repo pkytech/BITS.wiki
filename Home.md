@@ -25,3 +25,12 @@ bits.mtech.bill.server=http://192.168.0.7:8082
 7. Open command prompt `BITS/dissertation/FlowTest` and run tests using command `mvn clean compile test`. The test result report will be created in target folder `BITS/dissertation/FlowTest/target/surefire-reports/emailable-report.html`. 
 
 If all three tests are successful then complete configuration and process is successful.
+
+=====================
+## Steps for starting Eureka server on seperate server
+1. Modify all yml file located inside `<microservice>/src/main/resources` to change following URL
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8999/eureka/
+2. Rebuild all microservices as mentioned in above
